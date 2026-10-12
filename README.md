@@ -1,7 +1,7 @@
 # Integration Project (Image Classifier model + Arduino Uno hardware)
 
 ### Thought Process , Workflow and tools used:
-This project is a basic version of perception to action where I integrated my previously trained image classifier model based on resnet18 trained to clasify three different objects namely water bottle, human hand and closed book with arduino uno hardware components to create a basic version of perception to action where different signals were shown for each object.
+This project is a basic version of perception to action where I integrated my previously trained image classifier model based on resnet18 trained to clasify three different objects namely water bottle, human hand and closed book (https://github.com/Sankaranarayanan12/robotics-perception-pipeline.git) with arduino uno hardware components to create a basic version of perception to action where different signals were shown for each object.
 
 These are the following tools and technologies I explored and learnt while doing this project:
 1) Docker 
